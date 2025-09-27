@@ -11,14 +11,7 @@ import ScrollProgress from '@/components/ScrollProgress';
 
 const Index = () => {
   return (
-    <div className="min-h-screen content-wrapper">
-      {/* Liquid Glass Animation Background */}
-      <div 
-        data-us-project="L8XALYidHEvWpJ1aqlI5" 
-        className="liquid-glass-bg"
-        aria-hidden="true"
-      />
-      
+    <>
       <ScrollProgress />
       <Navigation />
       <main>
@@ -31,7 +24,7 @@ const Index = () => {
         <Contact />
       </main>
       <Footer />
-    </div>
+    </>
   );
 };
 

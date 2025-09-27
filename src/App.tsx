@@ -21,7 +21,9 @@ const router = createBrowserRouter(
       <Route path="*" element={<NotFound />} />
     </>
   ),
-  {}
+  {
+    basename: "/"
+  }
 );
 
 const App = () => (
